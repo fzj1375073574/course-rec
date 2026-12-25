@@ -1,0 +1,47 @@
+# ===== 数据集（体积过大，不纳入版本库）=====
+# MOOCCube 原始数据与 course_rec 数据：约 3.87 GB，单文件最大 1.67 GB（超过 GitHub 100 MB 限制）
+courserec/data/
+# TransGNN 数据集：约 66 MB 的 pkl/txt
+TransGNN/Data/
+
+# ===== 运行产物与缓存 =====
+courserec/tmp/
+tmp/
+output/
+outputs/
+runs/
+checkpoints/
+logs/
+*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 模型权重 =====
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 密钥与本地配置 =====
+*.pem
+.env
